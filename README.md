@@ -27,11 +27,14 @@ A lightweight **FastAPI**-based HTTP service that shortens URLs, redirects to th
 ```
 
 ### Install dependancies
+```bash
 $ pip install -r requirements.txt
+```
 
 ### Run the Service
+```bash
 $ uvicorn main:app --reload --host 127.0.0.1 --port 8080
-
+```
 
 ## 🧰 Tech Stack
 Python 3.10+
@@ -43,10 +46,9 @@ Uvicorn – ASGI server
 
 ## ✅ Example Usage
 ### Create a short URL
-$ curl -X POST http://127.0.0.1:8080/ \
-     -H "Content-Type: application/json" \
-     -d '{"url": "https://google.com"}'
-
+```
+$ curl -X POST http://127.0.0.1:8080/ -H "Content-Type: application/json" -d '{"url": "https://google.com"}'
+```
 ### Redirect to the original
 Visit the returned short URL in your browser.
 
