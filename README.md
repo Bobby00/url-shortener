@@ -24,7 +24,7 @@ A lightweight **FastAPI**-based HTTP service that shortens URLs, redirects to th
 {
   "url": "https://example.com"
 }
-
+```
 
 ### Install dependancies
 $ pip install -r requirements.txt
